@@ -1,1 +1,0 @@
-目前打包脚本已经完成，打包采用xcodebuild命令行工具进行，只需要将要打包的APP的mobileprovision文件和打包证书（注：该证书是dis的打包证书，因为打包的时候只能有一个与dis相关的证书，建议开发证书使用另外的team组员账号生成certSigningRequest）即可。该脚本目前实现的功能：打包、替换icon、重写info.pist内容、重签名APP、自定义替换启动页的图片、替换推送账号、替换微信scheme配置（可实现）等。
